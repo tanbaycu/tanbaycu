@@ -25,7 +25,7 @@ I build web apps, bots, automation tools, and AI agent workflows when an idea wo
 
 ---
 
-### What I work with
+### What I vibe code (and spec) with 
 
 \* **Languages:** TypeScript, Python, JavaScript, Go, C, C++, Java, HTML, CSS/SCSS, SQL, Bash<br />
 \* **Frontend & Motion:** React 19, Next.js, Vite, Tailwind CSS, Framer Motion, GSAP, Lenis, Anime.js, Three.js, React Three Fiber, OGL (WebGL2), Recharts, Lottie, Zustand, React Router<br />
