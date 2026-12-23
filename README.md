@@ -1,9 +1,9 @@
 <div align="center">
 
 
-Tran Minh Tan (tanbaycu, pronounced "tân bảy cú" / *tuhn-buy-koo*)
+**Tran Minh Tan**, around since 2008 (**tanbaycu**, pronounced "tân bảy cú" / *tuhn-buy-koo*)
 
-Computer Science student at TDTU (K30), Ho Chi Minh City
+Computer Science student at Ton Duc Thang University, Ho Chi Minh City
 
 I build web apps, bots, automation tools, and AI agent workflows when an idea won't leave my head.
 
