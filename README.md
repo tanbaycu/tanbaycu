@@ -43,7 +43,7 @@ I build web apps, bots, automation tools, and AI agent workflows when an idea wo
 
 ### Side work
 
-\* Outside of coding projects, I also do MMO on [Telegram](https://t.me/tanbaycu), providing shared digital products and subscriptions via my [shop bot](https://telegram-shop-bot.baycubyte.workers.dev/).
+\* Outside of coding projects, I also do MMO on [Telegram](https://t.me/tanbaycu), providing shared digital products and subscriptions.
 
 ### Notes & Open Source
 
