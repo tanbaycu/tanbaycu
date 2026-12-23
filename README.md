@@ -48,7 +48,7 @@ I build web apps, bots, automation tools, and AI agent workflows when an idea wo
 ### Notes & Open Source
 
 \* Writing: [Spec-Driven Development](https://tanbaycu.is-a.dev/blog/spec-driven-development-canh-gioi-cao-hon-vibe-coding), [Anti-Slop UI Skills](https://tanbaycu.is-a.dev/blog/vibe-code-web-sao-cho-dung-bo-skill-chong-mui-ai), [Zero-Cost Cloudflare Edge](https://tanbaycu.is-a.dev/blog/kien-truc-cloudflare-edge-0-dong-2026), [Context Engineering 2026](https://tanbaycu.is-a.dev/blog/vibe-coding-2026-nghe-thuat-dieu-phoi-ai-agent)<br />
-\* Merged PRs in [HiTECH-Corporation/VS-Arduino](https://github.com/HiTECH-Corporation/VS-Arduino) and [is-a-dev/register](https://github.com/is-a-dev/register)
+\* Merged PRs in [is-a-dev/register](https://github.com/is-a-dev/register)
 
 <div align="center">
 
